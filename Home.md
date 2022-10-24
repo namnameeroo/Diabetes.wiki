@@ -1,4 +1,4 @@
-Welcome to the Diabetes wiki!
+## Welcome to the Diabetes wiki!
 
 ## convention
-- commit convention
+#### [commit convention]('https://github.com/namnameeroo/Diabetes/wiki/commit-convention')
