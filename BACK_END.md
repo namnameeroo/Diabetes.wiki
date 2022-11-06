@@ -16,5 +16,8 @@
 어드민 | 영양 정보 등록 | POST | {{base_url}}/api/v1/admin/foods/{foodId} | admin |  
 어드민 | 영양 정보 삭제 | DELETE | {{base_url}}/api/v1/admin/foods/{foodId} | admin |  
 
+## ERD
+![image](https://user-images.githubusercontent.com/62924471/200166400-5167fec0-f935-44c7-8e75-1a33f29e35ca.png)
+
 
 
