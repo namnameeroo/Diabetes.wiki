@@ -1,6 +1,6 @@
 ## API 기능 명세
 
-기능 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 상세 | method | URI | authority | 구현 상태
+기능| 상세 | method | URI | authority | 구현 상태
 -- | -- | -- | -- | -- | --
 사용자 | 로그인 요청 | GET | {{base_url}}/oauth2/authorization/{authProviderType}?redirect_uri={{redirect_uri}} | all |  
 사용자 | 사용자 정보 | GET | {{base_url}}/api/v1/users/me | user |  
